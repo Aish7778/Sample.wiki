@@ -1,4 +1,4 @@
-Welcome to the Sample wiki!
+![](https://github.com/Aish7778/Sample/blob/main/Different-Types-resiendtial.jpg)Welcome to the Sample wiki!
 **hey**
 _hello_
 # hi
