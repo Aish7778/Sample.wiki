@@ -8,10 +8,10 @@ _hello_
 * hey
 * hii
 1. aa
-<img src="![framed](https://user-images.githubusercontent.com/118810703/203295271-f44f6d7d-3e05-41f3-bb9d-773a91304656.jpg)" height=100px width=100px/>
+<img src="https://user-images.githubusercontent.com/118810703/203295271-f44f6d7d-3e05-41f3-bb9d-773a91304656.jpg" height=100px width=100px />
 
 1. bbb
 1. ccc
 
-<img src="C:/Users/Aishwarya Choukimath/Downloads/types-of-building.png" height=500px width=500px/>
+<img src="C:/Users/Aishwarya Choukimath/Downloads/types-of-building.png" height=500px width=500px />
 
